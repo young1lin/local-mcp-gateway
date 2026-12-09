@@ -1,5 +1,10 @@
 # local-mcp-gateway
 
+> [!IMPORTANT]
+> **Archived — this project has moved to [swiss](https://github.com/young1lin/swiss).**
+> swiss is its successor: the same idea (every MCP server on one loopback port, `127.0.0.1:19999`), rebuilt as a single Rust binary with the admin panel embedded — no Node runtime, no `node_modules`, no `npx` wrapper. On the same workload it measures 22.4 MB RSS against the 113.8 MB this Node gateway took.
+> This repository is read-only. New features, fixes and releases land in swiss.
+
 One Node process that hosts every MCP server your AI clients need, on HTTP paths — replacing the
 duplicated `npx` / `uvx` stdio spawns scattered across project `.mcp.json` files.
 
